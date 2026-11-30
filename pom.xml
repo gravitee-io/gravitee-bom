@@ -72,6 +72,7 @@
         <logback.version>1.5.38</logback.version>
         <logback-json.version>0.1.5</logback-json.version>
         <lombok.version>1.18.48</lombok.version>
+        <micrometer.version>1.18.0</micrometer.version>
         <mockito.version>5.23.0</mockito.version>
         <mockito-inline.version>5.2.0</mockito-inline.version>
         <netty.version>4.2.21.Final</netty.version>
@@ -312,6 +313,15 @@
                         <artifactId>*</artifactId>
                     </exclusion>
                 </exclusions>
+            </dependency>
+
+            <!-- Spring 7.1 needs Micrometer 1.18, newer than the one managed by Vert.x 5.2 -->
+            <dependency>
+                <groupId>io.micrometer</groupId>
+                <artifactId>micrometer-bom</artifactId>
+                <version>${micrometer.version}</version>
+                <type>pom</type>
+                <scope>import</scope>
             </dependency>
 
             <dependency>
