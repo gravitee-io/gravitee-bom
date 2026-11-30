@@ -84,7 +84,7 @@
         <spring.version>6.2.19</spring.version>
         <spring-security.version>6.5.11</spring-security.version>
         <testcontainers.version>2.0.5</testcontainers.version>
-        <vertx.version>5.0.12</vertx.version>
+        <vertx.version>5.2.3</vertx.version>
     </properties>
 
     <dependencyManagement>
