@@ -291,6 +291,19 @@
                 <classifier>windows-x86_64</classifier>
             </dependency>
 
+            <!-- Vert.x pulls Jackson 3 on JDK 21+, while Gravitee stays on Jackson 2 -->
+            <dependency>
+                <groupId>io.vertx</groupId>
+                <artifactId>vertx-core</artifactId>
+                <version>${vertx.version}</version>
+                <exclusions>
+                    <exclusion>
+                        <groupId>tools.jackson.core</groupId>
+                        <artifactId>*</artifactId>
+                    </exclusion>
+                </exclusions>
+            </dependency>
+
             <dependency>
                 <groupId>io.vertx</groupId>
                 <artifactId>vertx-dependencies</artifactId>
