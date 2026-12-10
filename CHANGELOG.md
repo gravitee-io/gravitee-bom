@@ -1,3 +1,10 @@
+# [10.0.0-alpha.2](https://github.com/gravitee-io/gravitee-bom/compare/10.0.0-alpha.1...10.0.0-alpha.2) (2026-12-10)
+
+
+### Bug Fixes
+
+* **ci:** update the gravitee orb to 5.23.0 ([b04b9b3](https://github.com/gravitee-io/gravitee-bom/commit/b04b9b3638ede5581e025766f85c3f63fd896da4))
+
 # [10.0.0-alpha.1](https://github.com/gravitee-io/gravitee-bom/compare/9.0.12...10.0.0-alpha.1) (2026-12-10)
 
 
