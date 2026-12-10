@@ -1,3 +1,44 @@
+# [10.0.0-alpha.1](https://github.com/gravitee-io/gravitee-bom/compare/9.0.12...10.0.0-alpha.1) (2026-12-10)
+
+
+### Bug Fixes
+
+* **deps:** align Micrometer on 1.18.0 ([70ca697](https://github.com/gravitee-io/gravitee-bom/commit/70ca697f40fef2e643823d61022fd46e53f71505))
+* **deps:** exclude Jackson 3 pulled by vertx-core ([66b6cbd](https://github.com/gravitee-io/gravitee-bom/commit/66b6cbdeb4e8108dce55289d910f4fd98c7c7a6d))
+* **deps:** manage the Netty HTTP/3 and QUIC codecs pulled by Vert.x 5.2 ([c5700e3](https://github.com/gravitee-io/gravitee-bom/commit/c5700e3d01ab479da81136a253be0c8a1e268bd2))
+* **deps:** update BouncyCastle to 1.87 ([6fd8880](https://github.com/gravitee-io/gravitee-bom/commit/6fd8880d819b96650acdfdc36027d1b19f12f3c6))
+* **deps:** update Jackson to 2.21.9 ([c48013f](https://github.com/gravitee-io/gravitee-bom/commit/c48013f3368362e6727fa5eb19d2256625c72d6b))
+* **deps:** update Jetty to 12.1.15 ([7f245e6](https://github.com/gravitee-io/gravitee-bom/commit/7f245e65bce6a5cf5a653080aa42406002fa29e1))
+* **deps:** update Logback to 1.6.8 ([0d2e2ff](https://github.com/gravitee-io/gravitee-bom/commit/0d2e2fff40db470309cf0ebfa118079060603508))
+
+
+### chore
+
+* **deps:** stop managing mockito-inline ([7564b8f](https://github.com/gravitee-io/gravitee-bom/commit/7564b8f13a5b367a42a70134a19ebd29d05c4f14))
+
+
+### Features
+
+* **deps:** upgrade JUnit to 6.1.3 ([2832cd8](https://github.com/gravitee-io/gravitee-bom/commit/2832cd844cd72afd5e4014ad494dcc06a488c69b))
+* **deps:** upgrade Spring to 7.1.0 and Spring Security to 7.2.0 ([fe8265b](https://github.com/gravitee-io/gravitee-bom/commit/fe8265b9219a3f7d8d3bc1f8f4208c0370c8d69d))
+* **deps:** upgrade vertx to 5.2.3 ([8f3f6d1](https://github.com/gravitee-io/gravitee-bom/commit/8f3f6d18da7e25ca62f86514e37e729ae432dc54))
+
+
+### BREAKING CHANGES
+
+* **deps:** mockito-inline is no longer managed; it has been empty since Mockito 5,
+declare mockito-core instead.
+
+https://gravitee.atlassian.net/browse/APIM-15551
+* **deps:** Spring Framework 7 and Spring Security 7 remove deprecated APIs, such as the
+non-lambda HttpSecurity DSL and AntPathRequestMatcher, and no longer honour javax.annotation
+lifecycle annotations (@PostConstruct, @PreDestroy, @Resource).
+
+https://gravitee.atlassian.net/browse/APIM-15551
+* **deps:** Vert.x moves from 5.0 to 5.2, which changes APIs that consumers may rely on.
+
+https://gravitee.atlassian.net/browse/APIM-15551
+
 ## [9.0.12](https://github.com/gravitee-io/gravitee-bom/compare/9.0.11...9.0.12) (2026-11-25)
 
 
