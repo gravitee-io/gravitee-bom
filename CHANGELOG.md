@@ -1,3 +1,10 @@
+## [9.0.13](https://github.com/gravitee-io/gravitee-bom/compare/9.0.12...9.0.13) (2026-12-11)
+
+
+### Bug Fixes
+
+* **deps:** manage netty-codec-mqtt alongside netty ([8af5404](https://github.com/gravitee-io/gravitee-bom/commit/8af540451b7f6ce460d918fdb58693e6f72c81d7))
+
 ## [9.0.12](https://github.com/gravitee-io/gravitee-bom/compare/9.0.11...9.0.12) (2026-11-25)
 
 
