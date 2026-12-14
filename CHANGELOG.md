@@ -1,3 +1,10 @@
+## [9.0.15](https://github.com/gravitee-io/gravitee-bom/compare/9.0.14...9.0.15) (2026-12-14)
+
+
+### Bug Fixes
+
+* **deps:** update vertx-core to 5.0.12-gravitee.2 ([b0c2faf](https://github.com/gravitee-io/gravitee-bom/commit/b0c2faf9d662334f2a1ef3d21fbb2d6fe363df0a))
+
 ## [9.0.14](https://github.com/gravitee-io/gravitee-bom/compare/9.0.13...9.0.14) (2026-12-14)
 
 
