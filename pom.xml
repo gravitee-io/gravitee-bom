@@ -85,6 +85,8 @@
         <spring-security.version>6.5.11</spring-security.version>
         <testcontainers.version>2.0.5</testcontainers.version>
         <vertx.version>5.0.12</vertx.version>
+        <!-- Gravitee build of vertx-core 5.0.12, with fixes not released upstream for 5.0.x -->
+        <vertx-core.version>5.0.12-gravitee.1</vertx-core.version>
     </properties>
 
     <dependencyManagement>
@@ -296,6 +298,12 @@
                 <classifier>windows-x86_64</classifier>
             </dependency>
 
+            <!-- An explicit entry wins over the vertx-dependencies import below -->
+            <dependency>
+                <groupId>io.vertx</groupId>
+                <artifactId>vertx-core</artifactId>
+                <version>${vertx-core.version}</version>
+            </dependency>
             <dependency>
                 <groupId>io.vertx</groupId>
                 <artifactId>vertx-dependencies</artifactId>
