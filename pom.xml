@@ -86,7 +86,7 @@
         <testcontainers.version>2.0.5</testcontainers.version>
         <vertx.version>5.0.12</vertx.version>
         <!-- Gravitee build of vertx-core 5.0.12, with fixes not released upstream for 5.0.x -->
-        <vertx-core.version>5.0.12-gravitee.1</vertx-core.version>
+        <vertx-core.version>5.0.12-gravitee.2</vertx-core.version>
     </properties>
 
     <dependencyManagement>
