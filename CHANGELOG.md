@@ -1,3 +1,10 @@
+## [9.0.16](https://github.com/gravitee-io/gravitee-bom/compare/9.0.15...9.0.16) (2026-12-15)
+
+
+### Bug Fixes
+
+* bump bouncy castle in 1.87 ([1cf3508](https://github.com/gravitee-io/gravitee-bom/commit/1cf3508fd977154a786a8944051a68c9a2f2f0cb))
+
 ## [9.0.15](https://github.com/gravitee-io/gravitee-bom/compare/9.0.14...9.0.15) (2026-12-14)
 
 
