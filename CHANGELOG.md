@@ -1,3 +1,12 @@
+# [10.0.0-alpha.3](https://github.com/gravitee-io/gravitee-bom/compare/10.0.0-alpha.2...10.0.0-alpha.3) (2026-12-18)
+
+
+### Bug Fixes
+
+* **deps:** update Netty to 4.2.22.Final and netty-tcnative to 2.0.87.Final ([22040bd](https://github.com/gravitee-io/gravitee-bom/commit/22040bddb668750b0c4619edfb0b33b00705253b))
+* **deps:** update Spring to 7.1.1 and Spring Security to 7.2.1 ([e131ae6](https://github.com/gravitee-io/gravitee-bom/commit/e131ae6b23ca5c709bcb14ed60d8eee00c42b62d))
+* **deps:** update Vert.x to 5.2.5 ([5311dce](https://github.com/gravitee-io/gravitee-bom/commit/5311dce4f2ebc3af3b310525949c2c8c0be5b3a2))
+
 # [10.0.0-alpha.2](https://github.com/gravitee-io/gravitee-bom/compare/10.0.0-alpha.1...10.0.0-alpha.2) (2026-12-10)
 
 
